@@ -43,22 +43,22 @@ nav{
 
 .hero-left{
   background:var(--navy);
-  padding:5rem 3.5rem 5rem 5rem;
+  padding:2.5rem 3.5rem 2.5rem 5rem;
   display:flex;flex-direction:column;justify-content:center;
   position:relative;overflow:hidden;
 }
 .hero-left::after{content:'';position:absolute;bottom:-80px;left:-80px;width:320px;height:320px;border-radius:50%;border:1px solid rgba(201,168,76,0.1)}
 .hero-left::before{content:'';position:absolute;top:-60px;right:-60px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(42,125,111,0.15)}
 
-.pill{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(42,125,111,0.18);color:#5ecbb8;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.35rem 0.9rem;border-radius:100px;border:1px solid rgba(94,203,184,0.2);margin-bottom:1.75rem;width:fit-content}
+.pill{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(42,125,111,0.18);color:#5ecbb8;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.35rem 0.9rem;border-radius:100px;border:1px solid rgba(94,203,184,0.2);margin-bottom:1.25rem;width:fit-content}
 .pill-dot{width:6px;height:6px;background:#5ecbb8;border-radius:50%;animation:pulse 2s ease infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.3}}
 
 h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,3vw,3.2rem);font-weight:400;line-height:1.12;color:#fff;margin-bottom:0.4rem}
 h1 em{font-style:italic;color:var(--gold)}
-.hero-role{font-size:0.82rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:2rem}
-.hero-bio{font-size:0.9rem;color:rgba(255,255,255,0.62);line-height:1.85;max-width:380px;margin-bottom:2.5rem}
-.hero-tags{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:3rem}
+.hero-role{font-size:0.82rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:1.25rem}
+.hero-bio{font-size:0.9rem;color:rgba(255,255,255,0.62);line-height:1.85;max-width:380px;margin-bottom:1.5rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.75rem}
 .tag{font-size:0.7rem;letter-spacing:0.08em;padding:0.3rem 0.75rem;border:1px solid rgba(201,168,76,0.3);color:rgba(255,255,255,0.55)}
 .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.06)}
 .hstat{background:var(--navy2);padding:1.25rem 1rem;text-align:center}
@@ -98,7 +98,7 @@ h1 em{font-style:italic;color:var(--gold)}
 }
 
 /* TIMELINE COLUMN */
-.hero-right{background:var(--white);padding:5rem 4rem;display:flex;flex-direction:column;justify-content:center}
+.hero-right{background:var(--white);padding:2.5rem 4rem;display:flex;flex-direction:column;justify-content:center}
 .timeline-heading{font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal);margin-bottom:1.25rem}
 
 .tl-legend{display:flex;gap:1.25rem;margin-bottom:1.75rem;align-items:center}
@@ -230,25 +230,6 @@ h1 em{font-style:italic;color:var(--gold)}
 .visit-counter img{height:14px;display:block;filter:brightness(0) invert(1);opacity:0.7}
 .visit-counter-label{font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.45)}
 
-/* COUNTDOWN */
-.countdown-bar{
-  background:var(--navy2);
-  border-bottom:1px solid rgba(201,168,76,0.2);
-  padding:0.75rem 3.5rem;
-  display:flex;align-items:center;justify-content:space-between;
-  flex-wrap:wrap;gap:0.75rem;
-  position:relative;z-index:99;
-  margin-top:60px;
-}
-.countdown-label{font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.45)}
-.countdown-units{display:flex;gap:1.25rem;align-items:center}
-.countdown-unit{text-align:center}
-.countdown-num{font-family:"Playfair Display",serif;font-size:1.5rem;font-weight:500;color:var(--gold);line-height:1;display:block}
-.countdown-unit-label{font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-top:2px;display:block}
-.countdown-sep{font-family:"Playfair Display",serif;font-size:1.2rem;color:rgba(255,255,255,0.15);padding-bottom:6px}
-.countdown-title{font-size:0.82rem;color:rgba(255,255,255,0.6);font-style:italic}
-.countdown-title strong{color:#fff;font-style:normal}
-
 /* BOOKMARKS */
 .bookmarks-sec{background:var(--navy);padding:5rem}
 .bookmarks-sec .sec-label{color:var(--gold)}
@@ -376,48 +357,6 @@ h1{animation-delay:0.15s}
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
-
-<!-- COUNTDOWN BAR -->
-<div class="countdown-bar" id="countdown-bar">
-  <div>
-    <p class="countdown-label">Countdown</p>
-    <p class="countdown-title">Until <strong>PGY-2</strong> begins</p>
-  </div>
-  <div class="countdown-units">
-    <div class="countdown-unit"><span class="countdown-num" id="cd-days">--</span><span class="countdown-unit-label">Days</span></div>
-    <span class="countdown-sep">:</span>
-    <div class="countdown-unit"><span class="countdown-num" id="cd-hours">--</span><span class="countdown-unit-label">Hours</span></div>
-    <span class="countdown-sep">:</span>
-    <div class="countdown-unit"><span class="countdown-num" id="cd-mins">--</span><span class="countdown-unit-label">Mins</span></div>
-    <span class="countdown-sep">:</span>
-    <div class="countdown-unit"><span class="countdown-num" id="cd-secs">--</span><span class="countdown-unit-label">Secs</span></div>
-  </div>
-</div>
-
-<script>
-(function() {
-  var target = new Date('2026-07-01T08:00:00');
-  function pad(n){ return String(n).padStart(2,'0'); }
-  function tick() {
-    var now = new Date();
-    var diff = target - now;
-    if (diff <= 0) {
-      document.getElementById('countdown-bar').innerHTML = '<p style="color:var(--gold);font-family:Playfair Display,serif;font-size:1rem;text-align:center;width:100%">Welcome to PGY-2! Time to focus on PM&R.</p>';
-      return;
-    }
-    var days  = Math.floor(diff / 86400000);
-    var hours = Math.floor((diff % 86400000) / 3600000);
-    var mins  = Math.floor((diff % 3600000)  / 60000);
-    var secs  = Math.floor((diff % 60000)    / 1000);
-    document.getElementById('cd-days').textContent  = pad(days);
-    document.getElementById('cd-hours').textContent = pad(hours);
-    document.getElementById('cd-mins').textContent  = pad(mins);
-    document.getElementById('cd-secs').textContent  = pad(secs);
-  }
-  tick();
-  setInterval(tick, 1000);
-})();
-</script>
 
 <!-- HERO: bio | photo | timeline -->
 <div class="hero">
@@ -1126,6 +1065,85 @@ if (sessionStorage.getItem('costco_unlocked') === '1') {
   <span class="visit-counter-label">Visitors</span>
   <img src="https://hits.sh/michaelmoradi.com.svg?style=flat&label=&color=c9a84c&labelColor=14213d" alt="visitor count" style="height:16px"/>
 </a>
+
+
+<!-- LAKERS CONFETTI EASTER EGG -->
+<script>
+(function () {
+  var secret = 'lakers', typed = '', running = false;
+  var colors = ['#FDB927', '#FDB927', '#FFC94D', '#552583', '#552583', '#7B4BA8'];
+
+  document.addEventListener('keydown', function (e) {
+    var t = e.target, tag = t && t.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || (t && t.isContentEditable)) return;
+    if (e.metaKey || e.ctrlKey || e.altKey || e.key.length !== 1) return;
+    typed = (typed + e.key.toLowerCase()).slice(-secret.length);
+    if (typed === secret) { typed = ''; confetti(); }
+  });
+
+  function confetti() {
+    if (running) return;
+    running = true;
+    var canvas = document.createElement('canvas');
+    canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10000';
+    document.body.appendChild(canvas);
+    var ctx = canvas.getContext('2d');
+    var dpr = window.devicePixelRatio || 1, W, H;
+    function resize() {
+      W = window.innerWidth; H = window.innerHeight;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+
+    var pieces = [], total = 260;
+    for (var i = 0; i < total; i++) {
+      pieces.push({
+        x: Math.random() * W,
+        y: -20 - Math.random() * H * 0.9,
+        w: 6 + Math.random() * 8,
+        h: 10 + Math.random() * 10,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        vy: 2 + Math.random() * 3.5,
+        vx: (Math.random() - 0.5) * 1.5,
+        sway: Math.random() * Math.PI * 2,
+        swaySpeed: 0.02 + Math.random() * 0.04,
+        rot: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.25
+      });
+    }
+
+    var start = performance.now(), duration = 7000;
+    function frame(now) {
+      ctx.clearRect(0, 0, W, H);
+      var alive = 0;
+      for (var i = 0; i < pieces.length; i++) {
+        var p = pieces[i];
+        p.sway += p.swaySpeed;
+        p.x += p.vx + Math.sin(p.sway) * 1.2;
+        p.y += p.vy;
+        p.rot += p.vr;
+        if (p.y < H + 30) alive++;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.scale(1, Math.abs(Math.cos(p.sway)) * 0.7 + 0.3);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        ctx.restore();
+      }
+      if (alive > 0 && now - start < duration + 4000) {
+        requestAnimationFrame(frame);
+      } else {
+        canvas.remove();
+        running = false;
+      }
+    }
+    window.addEventListener('resize', resize);
+    requestAnimationFrame(frame);
+  }
+})();
+</script>
 
 </body>
 </html>
