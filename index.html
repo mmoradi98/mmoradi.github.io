@@ -39,11 +39,11 @@ nav{
 .nav-links a:hover{color:var(--navy)}
 
 /* HERO three columns: bio | photo | timeline */
-.hero{min-height:100vh;display:grid;grid-template-columns:1fr auto 0.85fr;padding-top:60px}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr 1fr 0.6fr;padding-top:60px}
 
 .hero-left{
   background:var(--navy);
-  padding:2.5rem 3.5rem 2.5rem 5rem;
+  padding:2.5rem 3rem 2.5rem 4rem;
   display:flex;flex-direction:column;justify-content:center;
   position:relative;overflow:hidden;
 }
@@ -67,28 +67,18 @@ h1 em{font-style:italic;color:var(--gold)}
 
 /* PHOTO COLUMN */
 .hero-photo-col{
-  background:var(--navy);
-  width:260px;
-  display:flex;align-items:flex-end;justify-content:center;
-  padding:0 0 0 0;
-  border-left:1px solid rgba(255,255,255,0.06);
+  background:var(--navy2);
   position:relative;
   overflow:hidden;
-}
-.hero-photo-col::before{
-  content:'';position:absolute;
-  top:0;left:0;right:0;
-  height:60px;
-  background:linear-gradient(to bottom,var(--navy),transparent);
-  z-index:1;
+  min-height:420px;
 }
 .hero-photo{
+  position:absolute;inset:0;
   width:100%;
   height:100%;
   object-fit:cover;
-  object-position:top center;
+  object-position:center 20%;
   display:block;
-  opacity:0.88;
 }
 .hero-photo-fallback{
   width:100%;height:100%;
@@ -98,30 +88,30 @@ h1 em{font-style:italic;color:var(--gold)}
 }
 
 /* TIMELINE COLUMN */
-.hero-right{background:var(--white);padding:2.5rem 4rem;display:flex;flex-direction:column;justify-content:center}
+.hero-right{background:var(--white);padding:2.5rem 2rem;display:flex;flex-direction:column;justify-content:center}
 .timeline-heading{font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal);margin-bottom:1.25rem}
 
 .tl-legend{display:flex;gap:1.25rem;margin-bottom:1.75rem;align-items:center}
 .tl-legend-item{display:flex;align-items:center;gap:0.4rem;font-size:0.68rem;letter-spacing:0.08em;color:var(--muted);text-transform:uppercase}
 .tl-legend-dot{width:14px;height:14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;flex-shrink:0}
-.tl-legend-dot.active{border:2px solid var(--teal);background:var(--teal-light)}
-.tl-legend-dot.active::after{content:'';width:5px;height:5px;background:var(--teal);border-radius:50%}
-.tl-legend-dot.done{border:2px solid var(--gold);background:var(--gold-light);color:var(--gold)}
+.tl-legend-dot.active{border:2px solid #e8b923;background:#fff4cc}
+.tl-legend-dot.active::after{content:'';width:5px;height:5px;background:#e8b923;border-radius:50%}
+.tl-legend-dot.done{border:2px solid #2f9e5f;background:#e6f6ec;color:#2f9e5f}
 
 .tl-item{display:flex;gap:1.25rem;padding-bottom:1.75rem;position:relative}
 .tl-item:not(:last-child)::after{content:'';position:absolute;left:10px;top:22px;bottom:0;width:1px;background:var(--border)}
 
 .tl-dot{width:20px;height:20px;border-radius:50%;background:var(--white);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
-.tl-dot.active{border-color:var(--teal);background:var(--teal-light)}
-.tl-dot.active::after{content:'';width:7px;height:7px;background:var(--teal);border-radius:50%}
-.tl-dot.done{border-color:var(--gold);background:var(--gold-light);color:var(--gold);font-size:10px;font-weight:700}
+.tl-dot.active{border-color:#e8b923;background:#fff4cc}
+.tl-dot.active::after{content:'';width:7px;height:7px;background:#e8b923;border-radius:50%}
+.tl-dot.done{border-color:#2f9e5f;background:#e6f6ec;color:#2f9e5f;font-size:10px;font-weight:700}
 
 .tl-period{font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:0.2rem}
 .tl-title{font-size:0.92rem;font-weight:500;color:var(--navy);margin-bottom:0.15rem}
 .tl-sub{font-size:0.8rem;color:var(--muted)}
 .tl-badge{display:inline-block;margin-top:0.4rem;font-size:0.65rem;letter-spacing:0.08em;text-transform:uppercase;padding:0.2rem 0.6rem;border-radius:100px}
-.tl-badge.current{background:var(--teal-light);color:var(--teal)}
-.tl-badge.done{background:var(--gold-light);color:#8a6a1a}
+.tl-badge.current{background:#fff4cc;color:#8a6a00}
+.tl-badge.done{background:#e6f6ec;color:#2f7d4f}
 
 /* ABOUT */
 .about-sec{background:var(--white);padding:5rem}
@@ -216,20 +206,6 @@ h1 em{font-style:italic;color:var(--gold)}
 
 
 
-/* VISIT COUNTER */
-.visit-counter{
-  position:fixed;bottom:1.25rem;right:1.25rem;z-index:999;
-  background:var(--navy);border:1px solid rgba(201,168,76,0.25);
-  border-radius:100px;padding:0.4rem 0.9rem;
-  display:flex;align-items:center;gap:0.5rem;
-  box-shadow:0 4px 20px rgba(0,0,0,0.2);
-  opacity:0.85;transition:opacity 0.2s;
-}
-.visit-counter:hover{opacity:1}
-.visit-counter-dot{width:6px;height:6px;background:#5ecbb8;border-radius:50%;animation:pulse 2s ease infinite;flex-shrink:0}
-.visit-counter img{height:14px;display:block;filter:brightness(0) invert(1);opacity:0.7}
-.visit-counter-label{font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.45)}
-
 /* BOOKMARKS */
 .bookmarks-sec{background:var(--navy);padding:5rem}
 .bookmarks-sec .sec-label{color:var(--gold)}
@@ -238,11 +214,11 @@ h1 em{font-style:italic;color:var(--gold)}
 .bm-lock{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;max-width:360px;margin:0 auto;padding:2.5rem;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:4px}
 .bm-lock-icon{font-size:2rem}
 .bm-lock p{font-size:0.85rem;color:rgba(255,255,255,0.5);text-align:center}
-.bm-input-wrap{display:flex;gap:0;width:100%}
-.bm-input{flex:1;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-right:none;padding:0.75rem 1rem;font-family:'Inter',sans-serif;font-size:0.9rem;color:#fff;outline:none}
+.bm-input-wrap{display:flex;gap:0;width:100%;min-width:0}
+.bm-input{flex:1;min-width:0;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-right:none;padding:0.75rem 1rem;font-family:'Inter',sans-serif;font-size:0.9rem;color:#fff;outline:none}
 .bm-input::placeholder{color:rgba(255,255,255,0.3)}
 .bm-input:focus{border-color:var(--gold)}
-.bm-btn{background:var(--gold);border:none;color:var(--navy);font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.75rem 1.25rem;cursor:pointer;font-family:'Inter',sans-serif;font-weight:500;transition:opacity 0.2s}
+.bm-btn{flex-shrink:0;background:var(--gold);border:none;color:var(--navy);font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.75rem 1.25rem;cursor:pointer;font-family:'Inter',sans-serif;font-weight:500;transition:opacity 0.2s}
 .bm-btn:hover{opacity:0.85}
 .bm-error{font-size:0.78rem;color:#f87171;display:none}
 .bm-content{display:none}
@@ -327,19 +303,64 @@ h1{animation-delay:0.15s}
 .hero-tags{animation-delay:0.34s}
 .hero-stats{animation-delay:0.42s}
 
+.nav-toggle{display:none;background:none;border:1px solid var(--border);border-radius:4px;width:42px;height:38px;font-size:1.15rem;line-height:1;color:var(--navy);cursor:pointer}
+html{scroll-padding-top:64px}
+img{max-width:100%}
+
 @media(max-width:1000px){
-  .sideline-grid{grid-template-columns:1fr}
-  nav{padding:1rem 1.5rem}
-  .nav-links{display:none}
+  nav{padding:0.75rem 1.25rem}
+  .nav-toggle{display:block}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#f5f4f0;border-bottom:1px solid var(--border);padding:0.25rem 1.25rem 0.75rem;box-shadow:0 12px 24px rgba(0,0,0,0.08)}
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid var(--border)}
+  .nav-links li:last-child{border-bottom:none}
+  .nav-links a{display:block;padding:0.85rem 0;font-size:0.78rem}
+
   .hero{grid-template-columns:1fr;min-height:auto}
-  .hero-photo-col{width:100%;height:320px;border-left:none;border-top:1px solid rgba(255,255,255,0.06)}
-  .hero-right{padding:3rem 2rem}
-  .hero-left{padding:4rem 2rem}
-  .about-sec,.education,.contact-sec{padding:3rem 2rem}
-  .about-inner{grid-template-columns:1fr}
+  .hero-photo-col{order:-1;min-height:0;height:380px}
+  .hero-left{padding:2.5rem 1.5rem}
+  .hero-bio{max-width:none}
+  .hero-right{padding:2.5rem 1.5rem}
+
+  section,.about-sec,.education,.pub-sec,.advising-sec,.sideline-sec,.costco-sec,.bookmarks-sec,.contact-sec{padding:3.5rem 1.5rem}
+  .about-inner{grid-template-columns:1fr;gap:2rem}
   .edu-item{grid-template-columns:1fr;gap:0.25rem}
+  .advising-grid{grid-template-columns:1fr}
+  .advising-topics-grid{grid-template-columns:1fr}
+  .sideline-grid{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr}
-  footer{padding:1.5rem 2rem;flex-direction:column;gap:0.5rem;text-align:center}
+  .review-grid{grid-template-columns:1fr}
+  footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}
+}
+
+@media(max-width:600px){
+  body{font-size:14.5px}
+  .nav-name{font-size:0.92rem}
+  .nav-name span{display:none}
+  .hero-photo-col{height:340px}
+  h1{font-size:2.3rem}
+  .hero-role{font-size:0.74rem;letter-spacing:0.1em}
+  .hstat{padding:1rem 0.5rem}
+  .hstat-num{font-size:1.45rem}
+  .hstat-lbl{font-size:0.6rem;letter-spacing:0.06em}
+  .sec-title{font-size:1.6rem}
+
+  .pub-card{padding:1.25rem}
+  .pub-card-inner{grid-template-columns:1fr;gap:0.75rem}
+  .pub-meta{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;width:100%}
+  .pub-title{font-size:0.95rem}
+
+  .advising-card{padding:1.5rem}
+  .advising-cta{flex-direction:column;align-items:flex-start;padding:1.5rem}
+  .advising-cta-btn{width:100%;text-align:center}
+
+  .costco-header{flex-direction:column;align-items:flex-start}
+  .costco-header>div:last-child{text-align:left!important}
+  .review-footer{flex-wrap:wrap;gap:0.5rem}
+  .bm-grid{grid-template-columns:1fr}
+  .bm-lock{padding:1.75rem 1.25rem}
+  #costco-lock{padding:2.5rem 1.25rem!important}
+  .contact-card{padding:1.5rem}
 }
 </style>
 </head>
@@ -356,6 +377,7 @@ h1{animation-delay:0.15s}
     <li><a href="#bookmarks">My links</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
 </nav>
 
 <!-- HERO: bio | photo | timeline -->
@@ -506,7 +528,7 @@ h1{animation-delay:0.15s}
           <p class="pub-journal">Presented at Association of Academic Physiatrists (AAP) &nbsp;·&nbsp; February 20, 2026</p>
         </div>
         <div class="pub-meta">
-          <span class="pub-year">2025</span>
+          <span class="pub-year">2026</span>
           <span class="pub-link">View poster</span>
         </div>
       </div>
@@ -774,7 +796,7 @@ h1{animation-delay:0.15s}
     <div class="bm-lock-icon">🔐</div>
     <p>Enter your password to access your bookmarks</p>
     <div class="bm-input-wrap">
-      <input class="bm-input" type="password" id="bm-password" placeholder="Password" onkeydown="if(event.key==='Enter')bmUnlock()"/>
+      <input class="bm-input" size="1" type="password" id="bm-password" placeholder="Password" onkeydown="if(event.key==='Enter')bmUnlock()"/>
       <button class="bm-btn" onclick="bmUnlock()">Unlock</button>
     </div>
     <p class="bm-error" id="bm-error">Incorrect password. Try again.</p>
@@ -842,8 +864,8 @@ if (sessionStorage.getItem('bm_unlocked') === '1') {
     <span style="font-size:1.5rem">🛒</span>
     <p style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--navy)">Costco Reviews</p>
     <p style="font-size:0.82rem;color:var(--muted)">This section is password protected.</p>
-    <div style="display:flex;gap:0;max-width:300px;width:100%">
-      <input type="password" id="costco-pw" placeholder="Password" onkeydown="if(event.key==='Enter')costcoUnlock()"
+    <div style="display:flex;gap:0;max-width:300px;width:100%;min-width:0">
+      <input type="password" id="costco-pw" placeholder="Password" size="1" onkeydown="if(event.key==='Enter')costcoUnlock()"
         style="flex:1;border:1px solid var(--border);border-right:none;padding:0.65rem 1rem;font-family:'Inter',sans-serif;font-size:0.88rem;outline:none;background:#fff"/>
       <button onclick="costcoUnlock()"
         style="background:var(--navy);color:#fff;border:none;padding:0.65rem 1.1rem;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;font-family:'Inter',sans-serif">Unlock</button>
@@ -1059,13 +1081,21 @@ if (sessionStorage.getItem('costco_unlocked') === '1') {
   <p class="footer-copy">&copy; 2026 Michael M. Moradi, MD · PM&R Resident, Westchester Medical Center</p>
 </footer>
 
-<!-- VISIT COUNTER -->
-<a href="https://hits.sh/michaelmoradi.com/" target="_blank" rel="noopener" class="visit-counter" style="text-decoration:none">
-  <span class="visit-counter-dot"></span>
-  <span class="visit-counter-label">Visitors</span>
-  <img src="https://hits.sh/michaelmoradi.com.svg?style=flat&label=&color=c9a84c&labelColor=14213d" alt="visitor count" style="height:16px"/>
-</a>
 
+<script>
+(function () {
+  var btn = document.getElementById('nav-toggle');
+  var links = document.querySelector('.nav-links');
+  if (!btn || !links) return;
+  btn.addEventListener('click', function () {
+    var open = links.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { links.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+  });
+})();
+</script>
 
 <!-- LAKERS CONFETTI EASTER EGG -->
 <script>
