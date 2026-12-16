@@ -222,8 +222,8 @@ h1 em{font-style:italic;color:var(--gold)}
 .res-card:hover{border-color:var(--teal)}
 .res-icon{font-size:1.4rem;line-height:1}
 .res-name{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:400;color:var(--navy)}
-.res-desc{font-size:0.84rem;color:var(--muted);line-height:1.75}
-.res-meta{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:0.5rem;padding-top:0.9rem;border-top:1px solid var(--border);font-size:0.72rem;letter-spacing:0.06em;color:var(--muted)}
+.res-desc{font-size:0.84rem;color:var(--muted);line-height:1.75;margin-bottom:0.75rem}
+.res-meta{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:auto;padding-top:0.9rem;border-top:1px solid var(--border);font-size:0.72rem;letter-spacing:0.06em;color:var(--muted)}
 .res-open{color:var(--teal);letter-spacing:0.1em;text-transform:uppercase;white-space:nowrap}
 
 /* TRAINING MAP */
@@ -423,8 +423,8 @@ img{max-width:100%}
     <li><a href="#publications">Publications</a></li>
     <li><a href="#advising">Advising</a></li>
     <li><a href="#sideline">Sideline</a></li>
-    <li><a href="#bookmarks">My links</a></li>
     <li><a href="#resources">Resources</a></li>
+    <li><a href="#bookmarks">My links</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
@@ -716,7 +716,7 @@ img{max-width:100%}
   <div class="advising-intro">
     <p class="sec-label">Career advising</p>
     <h2 class="sec-title">Medical career guidance from someone in the trenches</h2>
-    <p>Whether you are navigating the medical school application process or targeting a PM&R residency, I offer personalized, honest guidance grounded in recent firsthand experience. All consultations begin with a free 20-minute introductory call.</p>
+    <p>Whether you are navigating the medical school application process or targeting a PM&R residency, I offer personalized, honest guidance grounded in recent firsthand experience, including interviewing applicants for PM&R residency. All consultations begin with a free 20-minute introductory call.</p>
   </div>
 
   <div class="advising-grid">
@@ -779,7 +779,7 @@ img{max-width:100%}
         <div class="advising-topic-icon">♿</div>
         <div>
           <p class="advising-topic-title">PM&R residency matching</p>
-          <p class="advising-topic-desc">Specialty-specific guidance for Physical Medicine and Rehabilitation, including how to stand out as a PM&R applicant and what programs look for.</p>
+          <p class="advising-topic-desc">Specialty-specific guidance for Physical Medicine and Rehabilitation, including how to stand out as a PM&R applicant and what programs look for. I have interviewed applicants myself, so you get the view from the interviewer's side.</p>
         </div>
       </div>
       <div class="advising-topic">
@@ -850,6 +850,31 @@ img{max-width:100%}
       <p class="contact-type">LinkedIn</p>
       <p class="contact-val">linkedin.com/in/michaelmoradi</p>
       <span class="contact-arrow">View profile →</span>
+    </a>
+  </div>
+</section>
+
+<!-- REHAB RESOURCES -->
+<section class="resources-sec" id="resources">
+  <p class="sec-label">Helpful tools</p>
+  <h2 class="sec-title" style="margin-bottom:0.5rem">Rehab resources</h2>
+  <p style="font-size:0.9rem;color:var(--muted);max-width:540px;line-height:1.85;margin-bottom:2.5rem">Public tools and references that are useful in rehabilitation medicine.</p>
+
+  <div class="res-grid">
+
+    <a class="res-card" href="https://cardiacrehabfinder.com/" target="_blank" rel="noopener">
+      <span class="res-icon">🫀</span>
+      <p class="res-name">Cardiac Rehab Finder</p>
+      <p class="res-desc">A free search tool for finding in-person cardiac rehabilitation programs near an address, with a choice of travel distance.</p>
+      <div class="res-meta"><span>cardiacrehabfinder.com</span><span class="res-open">Open &rarr;</span></div>
+    </a>
+
+
+    <a class="res-card" href="https://msktc.org/" target="_blank" rel="noopener">
+      <span class="res-icon">🧠</span>
+      <p class="res-name">MSKTC (Model Systems Knowledge Translation Center)</p>
+      <p class="res-desc">Free, research-based rehabilitation resources for people living with spinal cord injury, traumatic brain injury, or burn injury, including factsheets, videos, infographics and more.</p>
+      <div class="res-meta"><span>msktc.org</span><span class="res-open">Open &rarr;</span></div>
     </a>
   </div>
 </section>
@@ -925,24 +950,6 @@ if (sessionStorage.getItem('bm_unlocked') === '1') {
   });
 }
 </script>
-
-<!-- REHAB RESOURCES -->
-<section class="resources-sec" id="resources">
-  <p class="sec-label">Helpful tools</p>
-  <h2 class="sec-title" style="margin-bottom:0.5rem">Rehab resources</h2>
-  <p style="font-size:0.9rem;color:var(--muted);max-width:540px;line-height:1.85;margin-bottom:2.5rem">Public tools and references that are useful in rehabilitation medicine.</p>
-
-  <div class="res-grid">
-
-    <a class="res-card" href="https://cardiacrehabfinder.com/" target="_blank" rel="noopener">
-      <span class="res-icon">🫀</span>
-      <p class="res-name">Cardiac Rehab Finder</p>
-      <p class="res-desc">A free search tool for finding in-person cardiac rehabilitation programs near an address, with a choice of travel distance.</p>
-      <div class="res-meta"><span>cardiacrehabfinder.com</span><span class="res-open">Open &rarr;</span></div>
-    </a>
-
-  </div>
-</section>
 
 <!-- COSTCO REVIEWS -->
 <div id="costco-gate">
