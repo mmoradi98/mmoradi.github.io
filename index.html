@@ -60,6 +60,9 @@ h1 em{font-style:italic;color:var(--gold)}
 .hero-bio{font-size:0.9rem;color:rgba(255,255,255,0.62);line-height:1.85;max-width:380px;margin-bottom:1.5rem}
 .hero-tags{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.75rem}
 .tag{font-size:0.7rem;letter-spacing:0.08em;padding:0.3rem 0.75rem;border:1px solid rgba(201,168,76,0.3);color:rgba(255,255,255,0.55)}
+.tag-click{cursor:pointer;transition:color 0.2s,border-color 0.2s,background 0.2s;user-select:none;-webkit-tap-highlight-color:transparent}
+.tag-click:hover{color:#FDB927;border-color:#FDB927;background:rgba(85,37,131,0.35)}
+.tag-click:focus-visible{outline:2px solid #FDB927;outline-offset:2px}
 .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.06)}
 .hstat{background:var(--navy2);padding:1.25rem 1rem;text-align:center}
 .hstat-num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:500;color:var(--gold);line-height:1}
@@ -444,7 +447,7 @@ img{max-width:100%}
       <span class="tag">Neurorehabilitation</span>
       <span class="tag">Musculoskeletal</span>
       <span class="tag">Westchester Medical Center</span>
-      <span class="tag">Lakers fan</span>
+      <span class="tag tag-click" id="lakers-tag" role="button" tabindex="0" aria-label="Lakers fan, tap for confetti">Lakers fan</span>
     </div>
     <div class="hero-stats">
       <div class="hstat"><div class="hstat-num">PGY-2</div><div class="hstat-lbl">Current year</div></div>
@@ -1146,6 +1149,14 @@ img{max-width:100%}
     }
     window.addEventListener('resize', resize);
     requestAnimationFrame(frame);
+  }
+
+  var tag = document.getElementById('lakers-tag');
+  if (tag) {
+    tag.addEventListener('click', confetti);
+    tag.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); confetti(); }
+    });
   }
 })();
 </script>
